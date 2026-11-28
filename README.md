@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @ValentinaCostin96
 - 👀 I’m interested in Python, C/C++
-- 🌱 I’m currently learning Advance Python
 - 💞️ I’m looking to collaborate on Python projects
 - 📫 How to reach me: valentinacostin96@yahoo.com
 
